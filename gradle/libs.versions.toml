@@ -15,7 +15,7 @@ buildToolsVersion = "37.0.0"
 
 # https://developer.android.com/tools/releases/platforms
 #noinspection UnusedVersionCatalogEntry
-compileSdk = "37"
+compileSdk = "37.2"
 #noinspection UnusedVersionCatalogEntry
 minSdk = "26"
 

@@ -92,7 +92,10 @@ android {
 	ndkVersion = libs.versions.ndkVersion.get()
 
 	compileSdk {
-		version = release(libs.versions.compileSdk.get().toInt())
+		val parts = libs.versions.compileSdk.get().split('.')
+		version = release(parts[0].toInt()) {
+			parts.getOrNull(1)?.toInt()?.let { minorApiLevel = it }
+		}
 	}
 
 	if (isAddonBinLib) {
