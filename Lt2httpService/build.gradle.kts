@@ -333,20 +333,20 @@ if (addonZip != null && addonDir != null && addonIdDir != null &&
 					|#$binaryLine
 					|    return 'N/A', 'N/A'
 					|# END ${project.name}-patched: binary""".trimMargin()
-			val stopLine = """    lockfile = os.path.join(ADDON_PATH, ".lockfile")"""
+			val stopLine = """    stop_running_instance()"""
 			val stopLinePatched = """# BEGIN ${project.name}-patched: stop
 					|#$stopLine
 					|    from lt2http.addon import populateGlobals, startApp
-					|    if not populateGlobals():
+					|    if populateGlobals():
+					|        stop_running_instance()
+					|    else:
 					|        return False
-					|    lockfile = os.path.join(ADDON_PATH, '.lockfile')
-					|    if os.path.exists(lockfile):
-					|        os.remove(lockfile)
 					|# END ${project.name}-patched: stop""".trimMargin()
-			val startLine = """        return subprocess.Popen(args, **kwargs)"""
+			val startLine = """            return subprocess.Popen(args, **kwargs)"""
 			val startLinePatched = """# BEGIN ${project.name}-patched: start
 					|#$startLine
-					|        startApp(args[1:])
+					|            startApp(args[1:])
+					|            return False
 					|# END ${project.name}-patched: start""".trimMargin()
 			val retryLine = """        data = _json(url)"""
 			val retryLinePatched = """# BEGIN ${project.name}-patched: retry
