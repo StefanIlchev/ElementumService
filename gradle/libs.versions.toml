@@ -7,7 +7,7 @@ binaryWrapper-version = "1.0.27"
 elementum-versionCode = "105"
 
 #noinspection UnusedVersionCatalogEntry
-lt2http-versionCode = "44"
+lt2http-versionCode = "45"
 
 # https://developer.android.com/tools/releases/build-tools
 #noinspection UnusedVersionCatalogEntry
