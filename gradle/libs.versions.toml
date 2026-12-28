@@ -4,10 +4,10 @@
 binaryWrapper-version = "1.0.27"
 
 #noinspection UnusedVersionCatalogEntry
-elementum-versionCode = "104"
+elementum-versionCode = "105"
 
 #noinspection UnusedVersionCatalogEntry
-lt2http-versionCode = "43"
+lt2http-versionCode = "44"
 
 # https://developer.android.com/tools/releases/build-tools
 #noinspection UnusedVersionCatalogEntry
