@@ -25,7 +25,7 @@ ndkVersion = "30.0.16248370"
 
 # https://developer.android.com/ndk/guides/cmake
 #noinspection UnusedVersionCatalogEntry
-cmake = "4.1.2"
+cmake = "4.4.5"
 
 # https://developer.android.com/ndk/guides/cpp-support
 #noinspection UnusedVersionCatalogEntry
